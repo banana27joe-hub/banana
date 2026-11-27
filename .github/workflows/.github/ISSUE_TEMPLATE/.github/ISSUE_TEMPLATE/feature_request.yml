@@ -1,0 +1,17 @@
+name: Новая фича / механика
+description: Предложить идею или задачу для UnknowLands
+title: "[FEAT]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Описание механики или задачи
+      description: Что именно нужно добавить в UnknowLands?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Детали (Point & Click, 2D, интерфейс, лор)
+      placeholder: Опишите поведение при клике, анимации, условия...
