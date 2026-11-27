@@ -1,0 +1,17 @@
+# Временные файлы и артефакты сборки
+build/
+out/
+*.apk
+*.aab
+*.log
+
+# Кэш Gradle
+.gradle/
+android/build/.gradle/
+android/build/build/
+
+# Системные файлы и IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
