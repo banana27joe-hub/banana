@@ -1,0 +1,30 @@
+name: Баг-репорт
+description: Сообщить об ошибке в UnknowLands
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Что произошло?
+      description: Кратко опишите ошибку
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести?
+      placeholder: |
+        1. Открыть сцену...
+        2. Кликнуть в точку...
+        3. Наблюдать ошибку
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Режим / платформа
+      options:
+        - 2D / Горизонтальный режим (Point & Click)
+        - Android (Gradle / GitHub Actions)
+        - Репозиторий / CI
