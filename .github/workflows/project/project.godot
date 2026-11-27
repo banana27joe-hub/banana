@@ -1,0 +1,23 @@
+
+config_version=5
+
+[application]
+
+config/name="UnknowLands"
+config/description="A dark 2D horror adventure"
+config/version="0.1.0"
+config/features=PackedStringArray("4.4")
+config/renderer="gl_compatibility"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=960
+window/size/window_height_override=540
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
